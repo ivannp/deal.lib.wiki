@@ -1,7 +1,7 @@
 # 1C Responses Odds
 Response | Probability
 ---------|-------------
-1&spaced; | 53.05%
+1&diamonds; | 53.05%
 1H | 8.40%
 1S | 6.61%
 1NT | 20.73%
